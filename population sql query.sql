@@ -26,13 +26,9 @@ ORDER BY CAST(REPLACE(lagos_populaton, ',', '') AS UNSIGNED) DESC;
 FROM nigeria_states_population
 ORDER BY CAST(REPLACE(fct_population, ',', '') AS UNSIGNED) DESC;
 
-SELECT `akwa-ibom_lg`, `akwa-ibom_population`
-FROM nigeria_states_population
-ORDER BY CAST(REPLACE(`akwa-ibom_population`, ',', '') AS UNSIGNED) DESC;
 
 
-
--- Normalizing unsing union all and finding the most populous LGA in nigeria
+-- Normalizing using union all and finding the most populous LGA in nigeria
 SELECT 'Lagos' AS state,
        lagos_lg AS LGA,
        CAST(REPLACE(lagos_populaton, ',', '') AS UNSIGNED) AS population
@@ -564,14 +560,11 @@ ORDER BY frequency DESC, population DESC;
 
 
 
-
-
 -- FINDING  AVERAGE POPULATION(TO SEE AVERAGE FOR OTHER STATES, JUST CHANGE THE SELECT AND GROUP BY STATEMENTS TO THE STATES YOU WANT TO SEE)
 SELECT rivers_lg, AVG(rivers_population) AS avg_lga_population 
 FROM nigeria_states_population 
 GROUP BY rivers_lg 
 ORDER BY avg_lga_population DESC;
-
 
 
 
@@ -585,6 +578,7 @@ ORDER BY population DESC;
 
 
 
+
 -- TOTAL POPULATION
 SELECT
     SUM(population) AS total_nigeria_population
@@ -593,8 +587,7 @@ FROM nigeria_lgas;
 
 
 
-
--- TOTATAL POPULATION FROR EACH STATE
+-- TOTAL POPULATION FOR EACH STATE
 SELECT
     state,
     SUM(population) AS total_population
