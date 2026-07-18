@@ -76,6 +76,9 @@ This project significantly improved my understanding of:
 * Add indexes to improve query performance.
 * Compare state populations using advanced SQL window functions.
 
+# LINKS
+https://github.com/LindaDanalyst14/Nigerian-States-and-LGAs-Population-Analysis-Using-MYSQL/blob/main/population%20sql%20query.sql
+
 
 # ⭐ Conclusion
 This project provided hands-on experience in transforming a complex, real-world dataset into a structured format suitable for analysis. By applying SQL techniques such as data cleaning, normalization, aggregation, and view creation, I was able to generate meaningful insights into Nigeria’s LGA and state populations while strengthening my SQL problem-solving and debugging skills.
